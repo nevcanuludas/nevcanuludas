@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="560" viewBox="0 0 1200 560" role="img" aria-label="GitHub stats: 7,568 contributions · last 12 months, 9,406 contributions since 2014, 234 active days · last 12 months, 26 days longest streak · last 12 months. Languages: TypeScript 56%, HTML 13%, JavaScript 12%, Python 8%, CSS 6%, Nunjucks 2%, Other 3%. Most commits on Tuesdays, peak around 17:00 · 33% after 22:00 · 29% at weekends.">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="560" viewBox="0 0 1200 560" role="img" aria-label="GitHub stats: 7,568 contributions · last 12 months, 9,406 contributions since 2014, 233 active days · last 12 months, 26 days longest streak · last 12 months. Languages: TypeScript 56%, HTML 13%, JavaScript 12%, Python 8%, CSS 6%, Nunjucks 2%, Other 3%. Most commits on Tuesdays, peak around 17:00 · 33% after 22:00 · 29% at weekends.">
 <style>
   text { font-family: Inter, 'Inter Variable', system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif; }
   .eyebrow { font-size: 13px; letter-spacing: 1.6px; fill: #8b97a3; }
@@ -24,7 +24,7 @@
       <text x="56" y="156" class="lbl">contributions · last 12 months</text></g><g class="up" style="--d:0.18s">
       <text x="328" y="128" class="num">9,406</text>
       <text x="328" y="156" class="lbl">contributions since 2014</text></g><g class="up" style="--d:0.26s">
-      <text x="600" y="128" class="num">234</text>
+      <text x="600" y="128" class="num">233</text>
       <text x="600" y="156" class="lbl">active days · last 12 months</text></g><g class="up" style="--d:0.34s">
       <text x="872" y="128" class="num">26 days</text>
       <text x="872" y="156" class="lbl">longest streak · last 12 months</text></g>

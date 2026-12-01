@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://www.nevcan.com"><img src="./header.svg" alt="Nevcan Uludaş: CTPO at Dipnot, front-end architect, GUE instructor trainer" width="100%"></a>
+  <a href="https://www.nevcan.com"><img src="./header.svg" alt="Nevcan Uludaş: Technical co-founder at Dipnot, front-end architect, GUE instructor trainer" width="100%"></a>
 </p>
 
 <p align="center">
